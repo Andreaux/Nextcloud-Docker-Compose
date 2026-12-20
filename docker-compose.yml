@@ -1,6 +1,6 @@
 name: nextcloud
 
-x-nextcloud-version: &nextcloud-version '35.0.3'
+x-nextcloud-version: &nextcloud-version '35.0.4'
 
 # Nextcloud Stack
 #
